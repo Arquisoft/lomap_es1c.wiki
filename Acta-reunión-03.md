@@ -1,4 +1,4 @@
-#Reunión 03
+# Reunión 03
 Fecha: 14/02/2023 (clase 03 de laboratorio)
 
 ## Participantes:
