@@ -9,7 +9,7 @@ Fecha: 21/02/2023
 
 ## Acuerdo en el reparto de trabajo
 ### Damian y David:
-* Mockap del prototipo 
+* WireFrame del prototipo 
 ### Miguel y Rubén:
 * Como comunicarse con SOLID (escribir y recoger información de un POD de solid)
 
