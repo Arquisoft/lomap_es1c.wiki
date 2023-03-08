@@ -19,7 +19,7 @@ Fecha: 07/03/2023
   * [Permitir añadir nuevos lugares haciendo click en el mapa](https://github.com/Arquisoft/lomap_es1c/issues/24)
 
 * Miguel
-
+  *
 * Rubén
 
 
