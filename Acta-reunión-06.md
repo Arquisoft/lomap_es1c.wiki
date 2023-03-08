@@ -23,6 +23,6 @@ Fecha: 07/03/2023
 * Rubén
 
 
-## Tareas asignadas completadas
-* [Mostrar mapa](https://github.com/Arquisoft/lomap_es1c/issues/21)
-* [Añadir menú lateral](https://github.com/Arquisoft/lomap_es1c/issues/27)
+## Issues anteriores completados
+* [Mostrar mapa](https://github.com/Arquisoft/lomap_es1c/issues/21) (Damián)
+* [Añadir menú lateral](https://github.com/Arquisoft/lomap_es1c/issues/27) (David)
