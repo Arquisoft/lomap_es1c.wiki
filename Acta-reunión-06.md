@@ -9,14 +9,14 @@ Fecha: 07/03/2023
 
 ## Acuerdo en el reparto del trabajo
 * David
-* * [Completar documentación](https://github.com/Arquisoft/lomap_es1c/issues/15)
-* * [Añadir diagramas al punto 3 de la documentación](https://github.com/Arquisoft/lomap_es1c/issues/16)
-* * [Añadir funcionalidad básica al menú lateral](https://github.com/Arquisoft/lomap_es1c/issues/32)
+  * [Completar documentación](https://github.com/Arquisoft/lomap_es1c/issues/15)
+  * [Añadir diagramas al punto 3 de la documentación](https://github.com/Arquisoft/lomap_es1c/issues/16)
+  * [Añadir funcionalidad básica al menú lateral](https://github.com/Arquisoft/lomap_es1c/issues/32)
 [Crear mockups](https://github.com/Arquisoft/lomap_es1c/issues/17)
 * Damián
-* * [Comunicar el front-end con llamadas a la API](https://github.com/Arquisoft/lomap_es1c/issues/31)
-* * [Añadir filtros para mostrar/ocultar lugares en el mapa](https://github.com/Arquisoft/lomap_es1c/issues/22)
-* * [Permitir añadir nuevos lugares haciendo click en el mapa](https://github.com/Arquisoft/lomap_es1c/issues/24)
+  * [Comunicar el front-end con llamadas a la API](https://github.com/Arquisoft/lomap_es1c/issues/31)
+  * [Añadir filtros para mostrar/ocultar lugares en el mapa](https://github.com/Arquisoft/lomap_es1c/issues/22)
+  * [Permitir añadir nuevos lugares haciendo click en el mapa](https://github.com/Arquisoft/lomap_es1c/issues/24)
 
 * Miguel
 
