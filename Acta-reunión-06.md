@@ -19,9 +19,9 @@ Fecha: 07/03/2023
   * [Permitir añadir nuevos lugares haciendo click en el mapa](https://github.com/Arquisoft/lomap_es1c/issues/24)
 
 * Miguel
-- [Crear el parser que transforma los ficheros del POD a objetos modelo](https://github.com/Arquisoft/lomap_es1c/issues/38)
-- [Crear el serializer que transforma los objetos modelo a ficheros para el POD](https://github.com/Arquisoft/lomap_es1c/issues/39)
-- [Crear un sistema de autentificación](https://github.com/Arquisoft/lomap_es1c/issues/34)
+  - [Crear el parser que transforma los ficheros del POD a objetos modelo](https://github.com/Arquisoft/lomap_es1c/issues/38)
+  - [Crear el serializer que transforma los objetos modelo a ficheros para el POD](https://github.com/Arquisoft/lomap_es1c/issues/39)
+  - [Crear un sistema de autentificación](https://github.com/Arquisoft/lomap_es1c/issues/34)
 * Rubén
 
 
