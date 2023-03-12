@@ -8,9 +8,9 @@ Fecha: 04/03/2023
 
 
 ## Acuerdo en el reparto del trabajo
-David: [Añadir menú lateral](https://github.com/Arquisoft/lomap_es1c/issues/27)
-David: [Añadir listado todos los lugares del usuario](https://github.com/Arquisoft/lomap_es1c/issues/23)
-Damián: [Permitir añadir nuevos lugares haciendo click en el mapa](https://github.com/Arquisoft/lomap_es1c/issues/24)
+* David: [Añadir menú lateral](https://github.com/Arquisoft/lomap_es1c/issues/27)
+* David: [Añadir listado todos los lugares del usuario](https://github.com/Arquisoft/lomap_es1c/issues/23)
+* Damián: [Permitir añadir nuevos lugares haciendo click en el mapa](https://github.com/Arquisoft/lomap_es1c/issues/24)
 
 
 ## Issues cerrados
