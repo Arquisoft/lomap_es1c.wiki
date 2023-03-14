@@ -16,6 +16,8 @@ Fecha: 14/03/2023
 * Miguel
 
 * Rubén
+  - [Refactorizar codigo de solid.js](https://github.com/Arquisoft/lomap_es1c/issues/52)
+
 
 
 
