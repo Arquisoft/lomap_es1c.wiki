@@ -9,6 +9,9 @@ Fecha: 14/03/2023
 
 ## Acuerdo en el reparto del trabajo
 * David
+  - [Investigar acerca de Docker compose](https://github.com/Arquisoft/lomap_es1c/issues/62)
+  - [Buscar formas de añadir internacionalización al frontend](https://github.com/Arquisoft/lomap_es1c/issues/61)
+  - [Hacer pruebas con modo oscuro](https://github.com/Arquisoft/lomap_es1c/issues/65)
 
 * Damián
 
