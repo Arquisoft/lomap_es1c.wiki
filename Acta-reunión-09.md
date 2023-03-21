@@ -19,6 +19,5 @@ Fecha: 21/03/2023
 * Rubén
 
 
-## Issues anteriores actualizados/cerrados
-* David: [ACTUALIZADO - Investigación modo oscuro](https://github.com/Arquisoft/lomap_es1c/issues/65)
-* Damián: [CERRADO - Los lugares se duplican al recargar el mapa](https://github.com/Arquisoft/lomap_es1c/issues/58)
+## Issues anteriores cerrados
+* Damián: [Los lugares se duplican al recargar el mapa](https://github.com/Arquisoft/lomap_es1c/issues/58)
