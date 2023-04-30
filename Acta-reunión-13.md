@@ -1,1 +1,17 @@
-11. [04/04/2023](https://github.com/Arquisoft/lomap_es1c/wiki/Acta-reuni%C3%B3n-11)
+# Reunión 13
+Fecha: 18/04/2023
+
+## Participantes:
+* Miguel Suárez Artime
+* Damián Fernández Álvarez
+* David González Fernández
+* Rubén Caño Domínguez
+
+## Acuerdo en el reparto de trabajo:
+* Rubén:
+
+* Damián:
+
+* David:
+
+* Miguel:
