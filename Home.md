@@ -12,4 +12,4 @@ Welcome to the lomap_es1c wiki!
 9. [21/03/2023](https://github.com/Arquisoft/lomap_es1c/wiki/Acta-reuni%C3%B3n-09)
 10. [28/03/2023](https://github.com/Arquisoft/lomap_es1c/wiki/Acta-reuni%C3%B3n-10)
 11. [04/04/2023](https://github.com/Arquisoft/lomap_es1c/wiki/Acta-reuni%C3%B3n-11)
-11. [11/04/2023](https://github.com/Arquisoft/lomap_es1c/wiki/Acta-reuni%C3%B3n-12)
+12. [11/04/2023](https://github.com/Arquisoft/lomap_es1c/wiki/Acta-reuni%C3%B3n-12)
