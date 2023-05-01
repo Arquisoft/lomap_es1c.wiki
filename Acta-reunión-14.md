@@ -8,10 +8,10 @@ Fecha: 25/04/2023
 * Rubén Caño Domínguez
 
 ## Acuerdo en el reparto de trabajo:
-* Rubén:
+* Rubén: Test aceptación y arreglos menores.
 
-* Damián:
+* Damián: Documentación, test usabilidad, test frontend.
 
-* David:
+* David: Deployment, pruebas de carga, test frontend.
 
-* Miguel:
+* Miguel: Documentación y tests backend.
