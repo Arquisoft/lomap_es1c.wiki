@@ -8,10 +8,10 @@ Fecha: 11/04/2023
 * Rubén Caño Domínguez
 
 ## Acuerdo en el reparto de trabajo:
-* Rubén:
+* Rubén: Cambiar el formato de los ficheros a uno compatible con RDF como JSON-LD.
 
-* Damián:
+* Damián: Terminar los filtros y revisar la ventana de login.
 
-* David:
+* David: Tests front, implementación front para amigos.
 
-* Miguel:
+* Miguel: Arreglar la lógica del login e implementar la posibilidad de usar varios providers.
