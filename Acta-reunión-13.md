@@ -8,10 +8,10 @@ Fecha: 18/04/2023
 * Rubén Caño Domínguez
 
 ## Acuerdo en el reparto de trabajo:
-* Rubén:
+* Rubén: Implementación en solid para trabajar con fotos y arreglos menores en solid.
 
-* Damián:
+* Damián: Arreglos menores en el front y test front
 
-* David:
+* David: Arreglos menores en el front y Docker
 
-* Miguel:
+* Miguel: Arreglos menores en el back y implementación controladores para trabajar con fotos.
